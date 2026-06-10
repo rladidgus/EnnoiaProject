@@ -1,0 +1,7 @@
+# Pet Tour Field Dictionary
+
+반려동물 동반여행 API의 주요 필드 정의입니다.
+
+- `petName`: 동반 가능한 반려동물 종류 또는 크기
+- `relisMetm`: 목줄, 케이지, 배변봉투, 동반 제한 등 준비물과 제한사항
+

@@ -1,0 +1,22 @@
+# Test Scenarios
+
+## Wheelchair User
+
+서울역 근처에서 휠체어로 갈 수 있고 장애인 화장실 있는 관광지 추천해줘.
+
+## Infant Companion
+
+부산역 근처에서 유모차 끌고 갈 수 있는 실내 관광지 찾아줘.
+
+## Pet Companion
+
+강아지랑 같이 갈 수 있고 엘리베이터 있는 곳 추천해줘.
+
+## Complex Companion
+
+부모님은 오래 걷기 힘들고, 동생은 강아지를 데려가고 싶어. 서울에서 하루 코스 추천해줘.
+
+## Insufficient Information
+
+장애인 화장실이 있는지 확실한 곳만 추천해줘.
+

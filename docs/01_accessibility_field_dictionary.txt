@@ -1,0 +1,9 @@
+# Accessibility Field Dictionary
+
+무장애 여행 정보 API의 주요 필드 정의입니다.
+
+- `route`: 주출입구 턱, 경사로, 평탄한 진입 가능 여부
+- `elevator`: 엘리베이터, 휠체어 리프트, 진입 구역 확보 여부
+- `restroom`: 장애인 전용 화장실, 손잡이, 진입로, 위치 정보
+- `babycar`: 유모차 또는 휠체어 대여 가능 여부와 대여처
+
