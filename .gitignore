@@ -3,6 +3,7 @@
 backend/.env
 frontend/barrier-free/.env.local
 *.md
+!/README.md
 .venv/
 __pycache__/
 *.py[cod]
