@@ -2,7 +2,8 @@
 
 // 챗봇 사용X, App에서 import 안시킴
 import { useState, useEffect, useRef } from "react";
-import { Accessibility, Send, X, MessageCircle } from "lucide-react";
+import Image from "next/image";
+import { Send, X, MessageCircle } from "lucide-react";
 
 export default function ChatBot() {
   const [isOpen, setIsOpen] = useState(false);
@@ -84,12 +85,16 @@ export default function ChatBot() {
           {/* 헤더 (기존 디자인 유지) */}
           <div className="flex items-center justify-between px-5 py-4 border-b border-slate-100">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 bg-green-600 rounded-lg flex items-center justify-center shrink-0">
-                <Accessibility className="w-4 h-4 text-white" />
-              </div>
+              <Image
+                src="/bef-logo.png"
+                alt="베프 로고"
+                width={32}
+                height={32}
+                className="w-8 h-8 object-contain shrink-0"
+              />
               <div>
                 <p className="text-sm font-bold text-slate-900">
-                  Barrier-Free AI 가이드
+                  베프 AI 가이드
                 </p>
                 <p className="text-[11px] text-slate-400 font-medium">
                   Ennoia Agent 작동중
@@ -112,9 +117,13 @@ export default function ChatBot() {
                 className={`flex ${msg.role === "user" ? "justify-end" : "items-end gap-2"}`}
               >
                 {msg.role === "agent" && (
-                  <div className="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center mb-0.5">
-                    <Accessibility size={14} className="text-white" />
-                  </div>
+                  <Image
+                    src="/bef-logo.png"
+                    alt="베프 로고"
+                    width={24}
+                    height={24}
+                    className="w-6 h-6 object-contain mb-0.5"
+                  />
                 )}
                 <div
                   className={`px-4 py-3 text-sm leading-relaxed max-w-[82%] ${msg.role === "user" ? "bg-green-600 text-white rounded-2xl rounded-br-sm" : "bg-white border border-slate-200 rounded-2xl rounded-bl-sm shadow-sm text-slate-800"}`}
