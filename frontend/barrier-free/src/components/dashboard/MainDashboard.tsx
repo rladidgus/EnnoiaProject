@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
+import Image from "next/image";
 import {
   Accessibility,
   AlertTriangle,
@@ -777,11 +778,16 @@ export default function MainDashboard() {
         <div className="max-w-5xl mx-auto h-full px-6 grid grid-cols-3 items-center">
           <div />
           <div className="flex items-center justify-center gap-2.5">
-            <div className="w-9 h-9 bg-green-600 rounded-xl flex items-center justify-center shadow-sm">
-              <Accessibility className="w-5 h-5 text-white" />
-            </div>
+            <Image
+              src="/bef-logo.png"
+              alt="베프 로고"
+              width={40}
+              height={40}
+              className="w-10 h-10 object-contain"
+              priority
+            />
             <span className="text-xl font-bold text-slate-900 tracking-tight">
-              어디GO
+              베프
             </span>
           </div>
           <div className="flex justify-end">
@@ -1184,7 +1190,7 @@ export default function MainDashboard() {
 
       <footer className="border-t border-slate-200 bg-white w-full">
         <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-center text-xs text-slate-400">
-          © 2026 Team NOPE · 어디GO
+          © 2026 Team NOPE · 베프
         </div>
       </footer>
     </div>
